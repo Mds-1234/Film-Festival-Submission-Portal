@@ -84,7 +84,7 @@ Automated tests use a separate in-memory H2 database to avoid modifying applicat
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Mds-1234/Film-Festival-Submission-Portal
 cd "Film Festival Submission Portal"
 ```
 
